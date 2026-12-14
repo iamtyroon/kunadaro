@@ -1,0 +1,16 @@
+# Keep local planning, student data and WhatsApp credentials out of the public repo.
+_bmad-output/
+_bmad/custom/
+_bmad/**/.user*
+.bmad-help-setup-*.toml
+.env
+.env.*
+!.env.example
+data/
+exports/
+datasets/
+auth/
+auth_info_baileys/
+sessions/
+node_modules/
+__pycache__/
