@@ -1,9 +1,11 @@
-# School Chat Digest
+# KunaDaro?
 
-**Project brief · v0.1 · December 2026**  
+*Jua kuna nini bila kuscroll.*
+
+**Project brief · v0.2 · December 2026**  
 **Status:** Design only. No live account is connected, and no monitoring is running.
 
-School Chat Digest is a planned WhatsApp bot that turns busy group conversations into a short, private digest of school updates. It is designed for existing groups, including archived ones, without needing chat exports, phone notifications, or a browser running day to day.
+KunaDaro? is a planned WhatsApp bot that cuts through the clutter in Kenyan class group chats. It gives students a short, private digest of what matters so they don't have to scroll through stickers, sales posts and side conversations. It is designed for existing groups, including archived ones, without needing chat exports, phone notifications, or a browser running day to day.
 
 ## What the user does
 
@@ -28,7 +30,7 @@ The bot does not post to groups, delete or hide messages inside WhatsApp, or cha
 | **Decision layer** | Surface CATs, assignments, deadlines, cancellations, venues and meaningful corrections. Omit clear ads, buy/sell posts, campaigns and standalone banter. Keep academic facts embedded in jokes. Distinguish a question from a confirmed announcement; use designated class reps for attribution. |
 | **Hourly digest** | Combine new and corrected updates, deduplicate reposts, and show where each item came from. Send nothing in a quiet hour. Store delivery state so a retry does not resend a digest unnecessarily. |
 
-Start with an existing small multilingual model, not training from scratch. Evaluate redacted, labeled conversation windows across groups before fine-tuning. Include mixed-language replies, timetable screenshots, an ad disguised as a school notice, a student leader forwarding an academic notice, and a correction inside a joke thread. Keep raw exports, identifying examples and account details out of this repository.
+Start with Gemma 4 E4B-IT as the candidate chat and image reader and Laya as the decision layer. Benchmark them before fine-tuning; neither is deployed. Evaluate redacted, labeled conversation windows across groups before fine-tuning. Include mixed-language replies, timetable screenshots, an ad disguised as a school notice, a student leader forwarding an academic notice, and a correction inside a joke thread. Keep raw exports, identifying examples and account details out of this repository.
 
 ## Milestones
 
@@ -39,6 +41,7 @@ Start with an existing small multilingual model, not training from scratch. Eval
 ## Living decisions
 
 - **v0.1:** Live messages are the source; exports are for evaluation only. Default delivery is an hourly, change-only private WhatsApp digest. Group moderation actions are out of scope.
+- **v0.2:** KunaDaro? is the project name. The product promise is less scrolling in busy student groups, without modifying the original chats.
 - **To validate:** The connector for archived groups, the private WhatsApp delivery path, and the best text and vision models for multilingual school chat.
 
 Update this README as decisions change. Record changes here rather than treating this first brief as a fixed spec.
